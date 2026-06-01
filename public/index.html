@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+    <title>JS Marine Survey - Maritime Technical Services</title>
+    
+    <!-- Meta tags para SEO -->
+    <meta name="description" content="Excellence in Maritime Technical Services in Panama. Professional maintenance, installation, and consulting services for the maritime industry.">
+    <meta name="keywords" content="maritime, technical services, Panama, ship maintenance, marine equipment">
+    <meta name="author" content="JS Marine Survey">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="JS Marine Survey - Maritime Technical Services in Panama">
+    <meta property="og:description" content="Excellence in Maritime Technical Services. Bunker quantity surveys, STS transfers, cargo inspections, and hydrocarbon sampling in Panama.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.jsmarimesurvey.com">
+    <meta property="og:image" content="https://www.jsmarimesurvey.com/public/assets/images/logo_jsmarineSurvey_azul.png">
+    <meta property="og:image:width" content="512">
+    <meta property="og:image:height" content="512">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="es_ES">
+    <meta property="og:site_name" content="JS Marine Survey">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="JS Marine Survey - Maritime Technical Services in Panama">
+    <meta name="twitter:description" content="Excellence in Maritime Technical Services. Bunker quantity surveys, STS transfers, cargo inspections, and hydrocarbon sampling in Panama.">
+    <meta name="twitter:image" content="https://www.jsmarimesurvey.com/public/assets/images/logo_jsmarineSurvey_azul.png">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- CSS Files (en orden de importancia) -->
+    <link rel="stylesheet" href="assets/css/animations.css?v=20250920-2305">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="assets/css/performance.css">
+
+    <!-- Favicon - Configuración profesional para múltiples navegadores -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+    <!-- Fallback para navegadores que no encuentren favicon en raíz -->
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+    <!-- High resolution favicons -->
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/images/logo_jsmarineSurvey_azul.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="assets/images/logo_jsmarineSurvey_azul.png">
+    <!-- Apple touch icon para dispositivos iOS -->
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/images/logo_jsmarineSurvey_azul.png">
+    <!-- Configuración para PWA y aplicaciones web -->
+    <meta name="theme-color" content="#1e3a5f">
+    <meta name="msapplication-TileColor" content="#1e3a5f">
+    <meta name="msapplication-TileImage" content="assets/images/logo_jsmarineSurvey_azul.png">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo logo-with-img" id="logo-home">
+                <img src="assets/images/logo_jsmarineSurvey_blanco.png" alt="JS Marine Survey Logo" class="logo-img" loading="lazy" />
+                <span class="logo-text">JS Marine Survey</span>
+            </a>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <!--
+            NOTA PROFESIONAL:
+            El contenido de la navbar (enlaces y selector de idioma) ya está dentro de .nav-content,
+            que es el contenedor que se muestra/oculta con el menú hamburguesa en móviles.
+            No es necesario duplicar ni mover elementos. Si se requiere un comportamiento diferente
+            para desktop vs mobile, se puede controlar solo con CSS y JS.
+        -->
+            <div class="nav-content">
+                <ul class="nav-links">
+                    <li><a href="#home" data-translate="nav.home">Home</a></li>
+                    <li><a href="#services" data-translate="nav.services">Services</a></li>
+                    <li><a href="#contact" data-translate="nav.contact">Contact</a></li>
+                    <li><a href="#feedback" data-translate="nav.feedback">Feedback</a></li>
+                    <li><a href="#about" data-translate="about.title"></a></li>
+                </ul>
+                <div class="language-switcher">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="es">ES</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Page -->
+    <div id="home" class="page active">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-image slider">
+                    <img class="slider-img active" src="assets/images/barco6.jpg" alt="Maritime Technical Services">
+                    <img src="assets/images/barco3.jpg" alt="Maritime Technical Services" class="slider-img">
+                    <img src="assets/images/barco4.jpg" alt="Maritime Technical Services" class="slider-img">
+                    <img src="assets/images/barco5.jpg" alt="Maritime Technical Services" class="slider-img">
+                    <img src="assets/images/barco1.jpg" alt="Maritime Technical Services" class="slider-img">
+                    <img src="assets/images/barco2.jpg" alt="Maritime Technical Services" class="slider-img">
+                    <button class="slider-btn prev" aria-label="Previous">&#10094;</button>
+                    <button class="slider-btn next" aria-label="Next">&#10095;</button>
+                </div>
+                <div class="hero-text">
+                    <!-- English Content -->
+                    <div class="lang-content active" data-lang="en">
+                        <h1 data-translate="hero.title">Excellence in Maritime Technical Services</h1>
+                        <p data-translate="hero.subtitle">Delivering world-class technical solutions for the maritime industry in Panama and beyond. Your trusted partner for precision, reliability, and innovation.</p>
+                        <a href="#services" class="cta-button" id="cta-services-en" data-translate="hero.cta">Explore Our Services</a>
+                    </div>
+                    <!-- Spanish Content -->
+                    <div class="lang-content" data-lang="es">
+                        <h1 data-translate="hero.title">Excelencia en Servicios Técnicos Marítimos</h1>
+                        <p data-translate="hero.subtitle">Brindamos soluciones técnicas de clase mundial para la industria marítima en Panamá y más allá. Su socio de confianza para precisión, confiabilidad e innovación.</p>
+                        <a href="#services" class="cta-button" id="cta-services-es" data-translate="hero.cta">Explora Nuestros Servicios</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Services Preview -->
+        <section class="services">
+            <div class="container">
+                <!-- English Content -->
+                <div class="lang-content active" data-lang="en">
+                    <h2 class="section-title" data-translate="services.title">Our Core Services</h2>
+                    <div class="services-grid" id="services-grid-en">
+                        <!-- Services will be loaded dynamically -->
+                    </div>
+                </div>
+                
+                <!-- Spanish Content -->
+                <div class="lang-content" data-lang="es">
+                    <h2 class="section-title" data-translate="services.title">Nuestros Servicios Principales</h2>
+                    <div class="services-grid" id="services-grid-es">
+                        <!-- Services will be loaded dynamically -->
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Services Page -->
+<div id="services" class="page">
+    <div class="page-header">
+        <div class="container">
+            <h1 class="lang-content active" data-lang="en" data-translate="pages.services">Our Services</h1>
+            <h1 class="lang-content" data-lang="es" data-translate="pages.services">Nuestros Servicios</h1>
+        </div>
+    </div>
+    <div class="container">
+        <div id="detailed-services">
+            <!-- Detailed services will be loaded dynamically -->
+        </div>
+    </div>
+</div>
+
+    <!-- Contact Page -->
+    <div id="contact" class="page">
+        <div class="page-header">
+            <div class="container">
+                <h1 class="lang-content active" data-lang="en" data-translate="pages.contact">Contact Us</h1>
+                <h1 class="lang-content" data-lang="es" data-translate="pages.contact">Contáctanos</h1>
+            </div>
+        </div>
+        <div class="container">
+            <div class="contact-layout">
+                <div class="contact-form">
+                    <h3 class="form-title" data-translate="forms.contact.title">Get In Touch</h3>
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="contact-name" data-translate="forms.contact.name">Full Name *</label>
+                            <input type="text" id="contact-name" name="name" required autocomplete="name">
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-email" data-translate="forms.contact.email">Email Address *</label>
+                            <input type="email" id="contact-email" name="email" required autocomplete="email">
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-phone" data-translate="forms.contact.phone">Phone Number</label>
+                            <input type="tel" id="contact-phone" name="phone" autocomplete="tel">
+                            <div class="phone-format-info" data-translate="forms.contact.phone_format">
+                                Panama: 6123-4567, 230-1234 | International: +507 6123-4567
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-subject" data-translate="forms.contact.subject">Subject *</label>
+                            <input type="text" id="contact-subject" name="subject" required autocomplete="off">
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-message" data-translate="forms.contact.message">Message *</label>
+                            <textarea id="contact-message" name="message" rows="5" required data-translate-placeholder="forms.contact.message_placeholder" autocomplete="off"></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn" data-translate="forms.contact.submit">Send Message</button>
+                        <div id="message-toast-contact" class="message-toast" style="display: none;"></div>
+                    </form>
+                </div>
+                <div class="contact-info" id="contact-info">
+                    <div class="lang-content active" data-lang="en">
+                        <h3 data-translate="contact_info.title">Get In Touch</h3>
+                        <div class="contact-item">
+                            <strong data-translate="contact_info.email">Email:</strong>
+                            <span>info@jsmarinesurvey.org</span>
+                        </div>
+                        <div class="contact-item">
+                            <strong data-translate="contact_info.phone">Phone:</strong>
+                            <span>+507 6301-9900</span>
+                        </div>
+                        <div class="contact-item">
+                            <strong data-translate="contact_info.address">Location:</strong>
+                            <span>Panama City, Panama</span>
+                        </div>
+                    </div>
+                    <div class="lang-content" data-lang="es">
+                        <h3 data-translate="contact_info.title">Contáctanos</h3>
+                        <div class="contact-item">
+                            <strong data-translate="contact_info.email">Email:</strong>
+                            <span>info@jsmarinesurvey.org</span>
+                        </div>
+                        <div class="contact-item">
+                            <strong data-translate="contact_info.phone">Teléfono:</strong>
+                            <span>+507 6301-9900</span>
+                        </div>
+                        <div class="contact-item">
+                            <strong data-translate="contact_info.address">Ubicación:</strong>
+                            <span>Ciudad de Panamá, Panamá</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Feedback Page -->
+<div id="feedback" class="page">
+    <div class="page-header">
+        <div class="container">
+            <h1 class="lang-content active" data-lang="en" data-translate="pages.feedback">Your Feedback Matters</h1>
+            <h1 class="lang-content" data-lang="es" data-translate="pages.feedback">Su Opinión Importa</h1>
+        </div>
+    </div>
+    <div class="container">
+        <div class="contact-form">
+            <h3 class="form-title" data-translate="forms.feedback.title">Share Your Experience</h3>
+            <form id="feedback-form">
+                <div class="form-group">
+                    <label for="feedback-name" data-translate="forms.feedback.name">Name</label>
+                    <input type="text" id="feedback-name" name="name" autocomplete="name">
+                </div>
+                <div class="form-group">
+                    <label for="feedback-email" data-translate="forms.feedback.email">Email (Optional)</label>
+                    <input type="email" id="feedback-email" name="email" autocomplete="email">
+                </div>
+                <div class="form-group">
+                    <label for="feedback-service" data-translate="forms.feedback.service">Service Used</label>
+                    <select id="feedback-service" name="service" autocomplete="off">
+                        <option value="" data-translate="forms.feedback.select_service">Select service</option>
+                        <!-- Options will be loaded dynamically by JavaScript -->
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="feedback-rating" data-translate="forms.feedback.rating">Overall Rating</label>
+                    <select id="feedback-rating" name="rating" autocomplete="off">
+                        <option value="" data-translate="forms.feedback.select_rating">Select rating</option>
+                        <!-- Options will be loaded dynamically by JavaScript -->
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="feedback-message" data-translate="forms.feedback.message">Your Feedback *</label>
+                    <textarea id="feedback-message" name="feedback" rows="6" required data-translate-placeholder="forms.feedback.message_placeholder" autocomplete="off"></textarea>
+                </div>
+                <div class="form-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="recommend" id="recommend">
+                        <span class="custom-checkbox"></span>
+                        <span data-translate="forms.feedback.recommend">I would recommend JS Marine Survey to others</span>
+                    </label>
+                </div>
+                <button type="submit" class="submit-btn" data-translate="forms.feedback.submit">Submit Feedback</button>
+                <div id="message-toast-feedback" class="message-toast" style="display: none;"></div>
+            </form>
+        </div>
+    </div>
+</div>
+
+    <!-- About Us Page -->
+<div id="about" class="page">
+    <div class="lang-content" data-lang="en">
+        <h2 class="section-title" style="text-align:center;" data-translate="about.title"></h2>
+        <div class="about-cards">
+            <div class="about-card">
+                <h3 data-translate="about.mission_title"></h3>
+                <p data-translate="about.mission_text"></p>
+            </div>
+            <div class="about-card">
+                <h3 data-translate="about.vision_title"></h3>
+                <p data-translate="about.vision_text"></p>
+            </div>
+            <div class="about-card">
+                <h3 data-translate="about.policy_title"></h3>
+                <p data-translate="about.policy_text"></p>
+            </div>
+        </div>
+    </div>
+    <div class="lang-content" data-lang="es">
+        <h2 class="section-title" style="text-align:center;" data-translate="about.title"></h2>
+        <div class="about-cards">
+            <div class="about-card">
+                <h3 data-translate="about.mission_title"></h3>
+                <p data-translate="about.mission_text"></p>
+            </div>
+            <div class="about-card">
+                <h3 data-translate="about.vision_title"></h3>
+                <p data-translate="about.vision_text"></p>
+            </div>
+            <div class="about-card">
+                <h3 data-translate="about.policy_title"></h3>
+                <p data-translate="about.policy_text"></p>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo logo-with-img">
+                <img src="assets/images/logo_jsmarineSurvey_blanco.png" alt="JS Marine Survey Logo" class="logo-img" loading="lazy" />
+                <span class="logo-text">JS Marine Survey</span>
+            </div>
+            <p class="footer-text" data-translate="footer.description">Your trusted partner for excellence in maritime technical services</p>
+            <div class="footer-bottom">
+                <p data-translate="footer.copyright">&copy; 2025 JS Marine Survey. All rights reserved. | Panama City, Panama</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Button 5076309900-->
+<a href="https://wa.me/50763019900" class="whatsapp-btn" target="_blank" aria-label="Contact via WhatsApp">💬</a>
+    <!-- Loading Indicator -->
+    <div id="loading" class="loading-indicator" style="display: none;">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Message Toast global eliminado, ahora cada formulario tiene su propio toast -->
+
+    <!-- JavaScript Files (en orden de dependencias) -->
+    <script src="assets/js/forms.js?v=1.1"></script>
+    <script src="assets/js/language.js?v=1.1"></script>
+    <script src="assets/js/main.js?v=1.1"></script>
+    
+    <!-- Analytics (opcional) -->
+    <!-- <script src="assets/js/analytics.js"></script> -->
+</body>
+</html>

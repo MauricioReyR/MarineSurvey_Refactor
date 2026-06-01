@@ -1,0 +1,95 @@
+/* ========================================
+   MARINESURVEY SOLUTIONS - PERFORMANCE OPTIMIZATIONS
+   Maritime Technical Services Website
+   ======================================== */
+
+/* ==== High DPI Screen Optimizations ==== */
+@media (-webkit-min-device-pixel-ratio: 2), 
+       (min-resolution: 192dpi) {
+    /* Optimize background images */
+    .hero::before,
+    .footer::before {
+        background-size: 50%;
+    }
+    
+    /* Sharpen text rendering */
+    body {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+}
+
+/* ==== Reduce Motion ==== */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+    
+    .hero::before,
+    .footer::before {
+        animation: none !important;
+    }
+}
+
+/* ==== Print Optimizations ==== */
+@media print {
+    /* Hide interactive elements */
+    .navbar,
+    .whatsapp-btn,
+    .cta-button,
+    .submit-btn,
+    .hamburger {
+        display: none !important;
+    }
+    
+    /* Optimize colors and backgrounds */
+    body {
+        color: #000 !important;
+        background: #fff !important;
+    }
+    
+    /* Ensure images print properly */
+    img {
+        max-width: 100% !important;
+        page-break-inside: avoid;
+    }
+    
+    /* Break pages appropriately */
+    h1, h2, h3 {
+        page-break-after: avoid;
+    }
+    
+    p {
+        orphans: 3;
+        widows: 3;
+    }
+}
+
+/* ==== Save Data Mode ==== */
+@media (prefers-reduced-data: reduce) {
+    /* Disable heavy background effects */
+    .hero::before,
+    .footer::before,
+    .nav-content::before,
+    .nav-content::after {
+        display: none !important;
+    }
+    
+    /* Simplify gradients */
+    .gradient-bg {
+        background: var(--navy-blue) !important;
+    }
+}
+
+/* ==== Loading State Optimizations ==== */
+.js-loading {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.js-loaded {
+    opacity: 1;
+}

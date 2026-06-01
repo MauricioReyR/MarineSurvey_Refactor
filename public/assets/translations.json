@@ -1,0 +1,254 @@
+{
+  "en": {
+    "nav": {
+      "home": "Home",
+      "services": "Services",
+      "contact": "Contact",
+      "feedback": "Feedback"
+    },
+    "hero": {
+      "title": "Excellence in Maritime Technical Services",
+      "subtitle": "Delivering world-class technical solutions for the maritime industry in Panama and beyond. Your trusted partner for precision, reliability, and innovation.",
+      "cta": "Explore Our Services"
+    },
+    "services": {
+      "title": "Flagship Service: Delivering Efficiency, Compliance, and Transparency",
+      "details_title": "Our Complete Service Portfolio",
+      "bunkering": {
+        "title": "BUNKER QUANTITY SURVEY",
+        "description": "Efficient bunker survey during the marine fuel supply compliant with ISO 8217 standards and MARPOL protocols, featuring real-time measurement technology to prevent losses due to operational deviations or errors."
+      },
+      "transfer": {
+        "title": "SHIP-TO-SHIP TRANSFER SURVEY",
+        "description": "Secure coordination of tanker-to-tanker transfers following OCIMF guidelines, utilizing specialized equipment and customized logistics. We minimize unnecessary port call costs and operational risks."
+      },
+      "draft_survey": {
+        "title": "DRAFT SURVEY",
+        "description": "Ensure precise cargo measurements with our professional Draft Survey services! By accurately calculating your vessel's displacement before and after loading/unloading, we provide reliable weight verification to prevent billing disputes, maintain regulatory compliance, and optimize vessel stability"
+      },
+      "tanker": {
+        "title": "TANKER/BARGE LOADING AND DISCHARGE",
+        "description": "Cargo Survey operations in compliant with API RP 2003 (safety) and ASTM D6970 (measurement). Specialized in crude oil, fuels, and derivatives. We ensure safe and efficient loading/unloading operations with real-time monitoring and reporting."
+      },
+      "terminal": {
+        "title": "TERMINAL INTERNAL TRANSFER",
+        "description": "Efficient survey while movement of hydrocarbons between storage tanks in terminals. We ensure safe and efficient terminal transfers with real-time monitoring and reporting."
+      },
+      "sampling": {
+        "title": "HYDROCARBON SAMPLING (Comprehensive Quality Control)",
+        "description": "<div style=\"display:flex;flex-direction:column;gap:4px;\"><span style=\"display:flex;align-items:center;gap:8px;\"><span>\uD83E\uDDEA</span> AASMT D4057 (Manual Sampling)</span><span style=\"display:flex;align-items:center;gap:8px;\"><span>\uD83E\uDD16</span> API 8.3 (Automatic Sampling)</span><span style=\"display:flex;align-items:center;gap:8px;\"><span>\uD83D\uDD17</span> ISO 3171 (Chain of Custody)</span></div>"
+      },
+      "tankert": {
+        "title": "TANKER TRUCK DISCHARGE",
+        "description": "Quantity survey with real time measurements of trucks while loading or discharge operations. Specialized in fuels, lubricants, and chemicals among others. Direct client-inspector communication for real-time monitoring."
+      }
+    },
+    "pages": {
+      "services": "Our Services",
+      "contact": "Contact Us",
+      "feedback": "Your Feedback Matters"
+    },
+    "forms": {
+      "contact": {
+        "title": "Get In Touch",
+        "name": "Full Name *",
+        "email": "Email Address *",
+        "phone": "Phone Number (Optional)",
+        "phone_format": "Panama: 6123-4567, 230-1234 | International: +507 6123-4567",
+        "subject": "Subject *",
+        "message": "Message *",
+        "message_placeholder": "Type your message here...",
+        "submit": "Send Message"
+      },
+      "feedback": {
+        "title": "Share Your Experience",
+        "name": "Name",
+        "email": "Email (Optional)",
+        "service": "Service Used",
+        "select_service": "Select service",
+        "rating": "Overall Rating",
+        "select_rating": "Select rating",
+        "message": "Your Feedback *",
+        "message_placeholder": "Share your experience...",
+        "recommend": "I would recommend JS Marine Survey to others",
+        "submit": "Submit Feedback",
+        "rating_excellent": "\u2B50\u2B50\u2B50\u2B50\u2B50 Excellent",
+        "rating_very_good": "\u2B50\u2B50\u2B50\u2B50 Very Good",
+        "rating_good": "\u2B50\u2B50\u2B50 Good",
+        "rating_fair": "\u2B50\u2B50 Fair",
+        "rating_needs_improvement": "\u2B50 Needs Improvement"
+      },
+      "messages": {
+        "contactSuccess": "Message sent successfully. Thank you for contacting us!",
+        "contactError": "Error: Could not send message. Please try again later.",
+        "feedbackSuccess": "Thank you for your feedback!",
+        "feedbackError": "Error: Could not send feedback. Please try again later.",
+        "networkError": "Network error. Please check your connection and try again.",
+        "validationError": "Please fill in all required fields correctly.",
+        "nameRequired": "Name is required.",
+        "nameTooShort": "Name must be at least 2 characters long.",
+        "nameTooLong": "Name cannot exceed 100 characters.",
+        "emailRequired": "Email is required.",
+        "emailInvalid": "Please enter a valid email address.",
+        "subjectRequired": "Subject is required.",
+        "subjectTooShort": "Subject must be at least 5 characters long.",
+        "subjectTooLong": "Subject cannot exceed 200 characters.",
+        "messageRequired": "Message is required.",
+        "messageTooShort": "Message must be at least 5 characters long.",
+        "messageTooLong": "Message cannot exceed 500 characters.",
+        "feedbackRequired": "Feedback is required.",
+        "feedbackTooShort": "Feedback must be at least 5 characters long.",
+        "feedbackTooLong": "Feedback cannot exceed 500 characters.",
+        "ratingInvalid": "Rating must be between 1 and 5 stars.",
+        "phoneInvalid": "Please enter a valid phone number."
+      }
+    },
+    "footer": {
+      "description": "Your trusted partner for excellence in maritime technical services",
+      "copyright": "\u00a9 2025 JS Marine Survey. All rights reserved. | Panama City, Panama"
+    },
+    "contact_info": {
+      "title": "Get In Touch",
+      "email": "Email",
+      "phone": "Phone",
+      "address": "Address",
+      "hours": "Business Hours",
+      "hours_value": "24/7 support, 365 days a year"
+    },
+    "about": {
+      "title": "About Us",
+      "mission_title": "Our Mission",
+      "mission_text": "Provide a high-quality inspection and certification service to our clients, following international maritime laws and regulations governed by the Panama Maritime Authority.",
+      "vision_title": "Our Vision",
+      "vision_text": "To be a leader in the inspection service for sampling hydrocarbon derivatives, their variants, and other types of products from vessels navigating Panamanian jurisdictional waters.",
+      "policy_title": "Safety Policy",
+      "policy_text": "JS MARINE SURVEY is a responsible company committed to implementing safe and healthy work practices for all our employees throughout the service process, inspecting samples of hydrocarbon derivatives, their variants, and other types of products on vessels, providing high-quality service and customer satisfaction."
+    }
+  },
+  "es": {
+    "nav": {
+      "home": "Inicio",
+      "services": "Servicios",
+      "contact": "Contacto",
+      "feedback": "Opiniones"
+    },
+    "hero": {
+      "title": "Excelencia en Servicios T\u00e9cnicos Mar\u00edtimos",
+      "subtitle": "Brindamos soluciones t\u00e9cnicas de clase mundial para la industria mar\u00edtima en Panam\u00e1 y m\u00e1s all\u00e1. Su socio de confianza para precisi\u00f3n, confiabilidad e innovaci\u00f3n.",
+      "cta": "Explora Nuestros Servicios"
+    },
+    "services": {
+      "title": "Servicio Insignia: Brindando Eficiencia, Cumplimiento y Transparencia",
+      "details_title": "Nuestro Portafolio Completo de Servicios",
+      "bunkering": {
+        "title": "INSPECCI\u00d3N DE CANTIDADES DE PRODUCTOS DE CONSUMO",
+        "description": "Inspecci\u00f3n eficiente de combustible durante el suministro mar\u00edtimo, conforme a los est\u00e1ndares ISO 8217 y los protocolos MARPOL, con tecnolog\u00eda de medici\u00f3n en tiempo real para prevenir p\u00e9rdidas por desviaciones operativas o errores"
+      },
+      "transfer": {
+        "title": "TRANFERENCIAS ENTRE TAQUEROS/BARCAZAS (STS)",
+        "description": "Operaciones de inspecci\u00f3n de carga en cumplimiento con API RP 2003 (seguridad) y ASTM D6970 (medici\u00f3n). Especializados en crudo, combustibles y derivados. Garantizamos operaciones de carga y descarga seguras y eficientes, con monitoreo y reportes en tiempo real."
+      },
+      "draft_survey": {
+        "title": "INSPECCI\u00d3N DE CALADO",
+        "description": "\u00a1Asegure mediciones precisas de carga con nuestros servicios profesionales de Draft Survey! Al calcular con precisi\u00f3n el desplazamiento de su embarcaci\u00f3n antes y despu\u00e9s de la carga/descarga, proporcionamos verificaci\u00f3n de peso confiable para prevenir disputas de facturaci\u00f3n, mantener el cumplimiento normativo y optimizar la estabilidad del buque."
+      },
+      "tanker": {
+        "title": "CARGA Y DESCARGA DE BUQUES CISTERNA/BARCAZA",
+        "description": "Operaciones de inspecci\u00f3n de carga que cumplen con las normas API RP 2003 (seguridad) y ASTM D6970 (medici\u00f3n). Nos especializamos en petr\u00f3leo crudo, combustibles y derivados. Garantizamos operaciones de carga y descarga seguras y eficientes con monitoreo e informes en tiempo real."
+      },
+      "terminal": {
+        "title": "TRANSFERENCIA INTERNA DE TERMINAL",
+        "description": "Inspecci\u00f3n eficiente durante el movimiento de hidrocarburos entre tanques de almacenamiento en terminales. Garantizamos transferencias seguras y eficientes en terminales, con monitoreo y reportes en tiempo real."
+      },
+      "sampling": {
+        "title": "MUESTREO DE HIDROCARBUROS (Control de Calidad Integral)",
+        "description": "<div style=\"display:flex;flex-direction:column;gap:4px;\"><span style=\"display:flex;align-items:center;gap:8px;\"><span>\uD83E\uDDEA</span> AASMT D4057 (Muestreo Manual)</span><span style=\"display:flex;align-items:center;gap:8px;\"><span>\uD83E\uDD16</span> API 8.3 (Muestreo Autom\u00e1tico)</span><span style=\"display:flex;align-items:center;gap:8px;\"><span>\uD83D\uDD17</span> ISO 3171 (Cadena de Custodia)</span></div>"
+      },
+      "tankert": {
+        "title": "DESCARGA DE CAMI\u00d3N CISTERNA",
+        "description": "Inspecci\u00f3n de cantidades con mediciones en tiempo real de camiones durante operaciones de carga o descarga. Especializados en combustibles, lubricantes, productos qu\u00edmicos, entre otros. Comunicaci\u00f3n directa entre el cliente y el inspector para un monitoreo en tiempo real."
+      }
+    },
+    "pages": {
+      "services": "Nuestros Servicios",
+      "contact": "Cont\u00e1ctanos",
+      "feedback": "Su Opini\u00f3n Importa"
+    },
+    "forms": {
+      "contact": {
+        "title": "Ponte en Contacto",
+        "name": "Nombre Completo *",
+        "email": "Correo Electr\u00f3nico *",
+        "phone": "N\u00famero de Tel\u00e9fono (Opcional)",
+        "phone_format": "Panam\u00e1: 6123-4567, 230-1234 | Internacional: +507 6123-4567",
+        "subject": "Asunto *",
+        "message": "Mensaje *",
+        "message_placeholder": "Escribe tu mensaje aqu\u00ed...",
+        "submit": "Enviar Mensaje"
+      },
+      "feedback": {
+        "title": "Comparte tu Experiencia",
+        "name": "Nombre",
+        "email": "Correo (Opcional)",
+        "service": "Servicio Utilizado",
+        "select_service": "Selecciona servicio",
+        "rating": "Calificaci\u00f3n General",
+        "select_rating": "Selecciona calificaci\u00f3n",
+        "message": "Tu Opini\u00f3n *",
+        "message_placeholder": "Comparte tu experiencia...",
+        "recommend": "Recomendar\u00eda JS Marine Survey a otros",
+        "submit": "Enviar Opini\u00f3n",
+        "rating_excellent": "\u2B50\u2B50\u2B50\u2B50\u2B50 Excelente",
+        "rating_very_good": "\u2B50\u2B50\u2B50\u2B50 Muy Bueno",
+        "rating_good": "\u2B50\u2B50\u2B50 Bueno",
+        "rating_fair": "\u2B50\u2B50 Regular",
+        "rating_needs_improvement": "\u2B50 Necesita Mejorar"
+      },
+      "messages": {
+        "contactSuccess": "Mensaje enviado con \u00e9xito. \u00a1Gracias por contactarnos!",
+        "contactError": "Error: No se pudo enviar el mensaje. Intenta m\u00e1s tarde.",
+        "feedbackSuccess": "\u00a1Gracias por tu opini\u00f3n!",
+        "feedbackError": "Error: No se pudo enviar el feedback. Intenta m\u00e1s tarde.",
+        "networkError": "Error de conexi\u00f3n. Verifica tu conexi\u00f3n e intenta nuevamente.",
+        "validationError": "Por favor completa todos los campos requeridos correctamente.",
+        "nameRequired": "El nombre es requerido.",
+        "nameTooShort": "El nombre debe tener al menos 2 caracteres.",
+        "nameTooLong": "El nombre no puede exceder 100 caracteres.",
+        "emailRequired": "El email es requerido.",
+        "emailInvalid": "Por favor ingresa un email v\u00e1lido.",
+        "subjectRequired": "El asunto es requerido.",
+        "subjectTooShort": "El asunto debe tener al menos 5 caracteres.",
+        "subjectTooLong": "El asunto no puede exceder 200 caracteres.",
+        "messageRequired": "El mensaje es requerido.",
+        "messageTooShort": "El mensaje debe tener al menos 5 caracteres.",
+        "messageTooLong": "El mensaje no puede exceder 500 caracteres.",
+        "feedbackRequired": "El comentario es requerido.",
+        "feedbackTooShort": "El comentario debe tener al menos 5 caracteres.",
+        "feedbackTooLong": "El comentario no puede exceder 500 caracteres.",
+        "ratingInvalid": "La calificaci\u00f3n debe ser entre 1 y 5 estrellas.",
+        "phoneInvalid": "Por favor ingresa un n\u00famero telef\u00f3nico v\u00e1lido."
+      }
+    },
+    "footer": {
+      "description": "Tu socio de confianza para la excelencia en servicios t\u00e9cnicos mar\u00edtimos",
+      "copyright": "\u00a9 2025 JS Marine Survey. Todos los derechos reservados. | Ciudad de Panam\u00e1, Panam\u00e1"
+    },
+    "contact_info": {
+      "title": "Ponte en Contacto",
+      "email": "Correo",
+      "phone": "Tel\u00e9fono",
+      "address": "Direcci\u00f3n",
+      "hours": "Horarios de Atenci\u00f3n",
+      "hours_value": "Atenci\u00f3n 24/7, 365 d\u00edas al a\u00f1o"
+    },
+    "about": {
+      "title": "Sobre Nosotros",
+      "mission_title": "Nuestra Misi\u00f3n",
+      "mission_text": "Brindar un servicio de inspecci\u00f3n y certificacion de alta calidad a nuestros clientes, siguiendo las leyes internacionales mar\u00edtimas y reglamentacones reguladas por la Autoridad Mar\u00edtima de Panam\u00e1.",
+      "vision_title": "Nuestra Visi\u00f3n",
+      "vision_text": "Ser lider en el servicio de inspeccion de tomas de muestras de derivados de hidrocarburos, sus variantes y otros tipos de productos delas enbarcaciones que naveguen por las aguas jurisdiccionales de Panam\u00e1.",
+      "policy_title": "Pol\u00edtica de Seguridad",
+      "policy_text": "JS MARINE SURVEY es una compa\u00f1ia responsable y comprometida con la ejecuci\u00f3n de pr\u00e1cticas de trabajo segura y saludables a todos nuestros empleados durante todo el proceso de servicio de inspecci\u00f3n de muestras de derivados de hidrocarburos, sus variantes y otros tipos de productos en las embarcaciones, proporcionando un servicio de alta calidad y satisfacci\u00f3n a nuestros clientes"
+    }
+  }
+}

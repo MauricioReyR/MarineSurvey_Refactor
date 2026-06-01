@@ -1,0 +1,12 @@
+RewriteEngine On
+
+# Página 404 personalizada
+ErrorDocument 404 /public/404.html
+
+# Redirigir todas las peticiones /api/* a backend/routes/api.php
+RewriteCond %{REQUEST_URI} ^/api/
+RewriteRule ^api/(.*)$ backend/routes/api.php [L,QSA]
+
+# Permitir acceso directo a archivos estáticos en public/
+RewriteCond %{REQUEST_URI} ^/assets/
+RewriteRule ^assets/(.*)$ public/assets/$1 [L]

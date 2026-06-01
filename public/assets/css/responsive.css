@@ -1,0 +1,1686 @@
+@media (max-width: 767px) {
+    .hero-image.slider {
+        position: relative !important;
+        width: 100vw !important;
+        max-width: 100vw !important;
+        margin: 0 auto !important;
+        aspect-ratio: 16/9 !important;
+        height: auto !important;
+        min-height: 180px !important;
+        max-height: 240px !important;
+        display: block !important;
+        border-radius: 10px !important;
+        overflow: hidden !important;
+        background: #fff;
+        box-shadow: none !important;
+    }
+    .slider-img {
+        position: absolute !important;
+        top: 0 !important;
+        left: 0 !important;
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        opacity: 0 !important;
+        pointer-events: none !important;
+        transition: opacity 0.4s;
+        z-index: 1;
+        background: #fff;
+    }
+    .slider-img.active {
+        opacity: 1 !important;
+        pointer-events: auto !important;
+        z-index: 2;
+    }
+    .hero-image.slider {
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 auto !important;
+    }
+}
+@media (max-width: 767px) {
+    .slider-btn {
+        display: none !important;
+    }
+}
+@media (max-width: 767px) {
+    .hero-content {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: flex-start !important;
+        gap: 1rem !important;
+        padding: 0 0.5rem !important;
+        width: 100% !important;
+        min-height: unset !important;
+        box-sizing: border-box;
+        text-align: center;
+    }
+    .hero-image.slider {
+        position: relative !important;
+        width: 100% !important;
+        min-height: 160px !important;
+        max-width: 100% !important;
+        max-height: 220px !important;
+        height: auto !important;
+        margin: 0 auto !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        border-radius: 0 !important;
+        overflow: hidden !important;
+        left: unset !important;
+        margin-left: unset !important;
+    }
+    .slider-btn {
+        display: none !important;
+    }
+    .hamburger {
+        display: flex !important;
+        position: fixed !important;
+        top: 1rem !important;
+        right: 1rem !important;
+        z-index: 1003 !important;
+    }
+}
+/* ========================================
+   MARINESURVEY SOLUTIONS - RESPONSIVE STYLES
+   Maritime Technical Services Website
+   ======================================== */
+
+/* ==== BREAKPOINTS ====
+   4K/UHD: 3840px+
+   QHD: 2560px - 3839px
+   FHD: 1920px - 2559px
+   Desktop: 1366px - 1919px
+   Laptop: 1024px - 1365px
+   Tablet: 768px - 1023px
+   Mobile Large: 480px - 767px
+   Mobile: 360px - 479px
+   Mobile Small: < 360px
+*/
+
+/* ==== 4K/UHD Displays ==== */
+@media screen and (min-width: 3840px) {
+    .container { max-width: 2800px; }
+    .hero-content { max-width: 2400px; }
+    html { font-size: 20px; }
+    h1 { font-size: 5.5rem; }
+    .hero-text p { font-size: 1.8rem; }
+    .service-card { padding: 4rem; }
+}
+
+/* ==== QHD Displays ==== */
+@media screen and (min-width: 2560px) and (max-width: 3839px) {
+    .container { max-width: 2200px; }
+    .hero-content { max-width: 2000px; }
+    html { font-size: 18px; }
+    h1 { font-size: 4.5rem; }
+    .hero-text p { font-size: 1.6rem; }
+}
+
+/* ==== FHD Displays ==== */
+@media screen and (min-width: 1920px) and (max-width: 2559px) {
+    .container { max-width: 1800px; }
+    .hero-content { max-width: 1600px; }
+    html { font-size: 16px; }
+    h1 { font-size: 4rem; }
+}
+
+/* ==== Desktop ==== */
+@media screen and (min-width: 1366px) and (max-width: 1919px) {
+    .container { max-width: 1280px; }
+    html { font-size: 16px; }
+}
+
+/* ==== Laptop/Small Desktop ==== */
+@media (max-width: 1365px) {
+    .nav-container {
+        padding: 0 1.5rem;
+    }
+    
+    .nav-links {
+        gap: 1.5rem;
+    }
+    
+    .nav-links a {
+        font-size: 0.9rem;
+        padding: 0.4rem 0.8rem;
+    }
+    
+    .lang-btn {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.85rem;
+        min-width: 45px;
+    }
+    
+    /* About Us Tablet */
+    .about-cards {
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 2rem;
+        padding: 0 1rem;
+    }
+    
+    .about-card {
+        padding: 2rem 1.5rem;
+    }
+}
+
+/* ==== Tablet ==== */
+@media (max-width: 1023px) {
+    /* Base adjustments */
+    html { font-size: 15px; }
+    
+    /* Container padding optimization */
+    .container { 
+        padding: 0 clamp(1rem, 5vw, 2rem);
+        max-width: 100%; 
+    }
+    
+    /* Navigation refinements */
+    .nav-container {
+        padding: 0.75rem clamp(1rem, 5vw, 2rem);
+    }
+    
+    .nav-links {
+        gap: clamp(1rem, 3vw, 1.5rem);
+    }
+    
+    .nav-links a {
+        font-size: 0.9rem;
+        padding: 0.5rem 0.8rem;
+    }
+    
+    /* Hero section adjustments */
+    .hero-content {
+        gap: clamp(2rem, 5vw, 3rem);
+    }
+    
+    .hero-text h1 {
+        font-size: clamp(2.5rem, 5vw, 3rem);
+    }
+    
+    /* Services grid optimization */
+    .services-grid {
+        grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+        gap: clamp(1.5rem, 4vw, 2rem);
+    }
+    
+    /* About section improvements */
+    .about-cards {
+        gap: clamp(1.5rem, 4vw, 2rem);
+    }
+}
+
+/* ==== Mobile ==== */
+@media (max-width: 767px) {
+    .nav-container {
+        padding: 0 1rem;
+        position: relative;
+    }
+    
+    /* Hide normal navigation links in mobile - PROFESSIONAL APPROACH */
+    .nav-links {
+        display: none !important;
+    }
+    
+    /* Hide language switcher in mobile */
+    .language-switcher {
+        display: none !important;
+    }
+    
+    /* Show hamburger menu in mobile */
+    .hamburger {
+        display: flex !important;
+        position: fixed !important;
+        top: 1rem !important;
+        right: 1rem !important;
+        z-index: 1003 !important;
+    }
+    
+    /* Mobile navigation overlay - Full screen when active */
+    .nav-content {
+        flex-direction: column;
+        gap: 1rem;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        background: rgba(30, 58, 95, 0.98);
+        backdrop-filter: blur(15px);
+        -webkit-backdrop-filter: blur(15px);
+        padding: 120px 1rem 2rem;
+        transform: translateX(-100%);
+        opacity: 0;
+        visibility: hidden;
+        transition: all 0.4s cubic-bezier(0.4, 0.0, 0.2, 1);
+        z-index: 1001;
+        overflow-y: auto;
+        /* Override the default flex display for mobile overlay */
+        display: flex !important;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    .nav-content::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(135deg, 
+            rgba(30, 58, 95, 0.9) 0%, 
+            rgba(44, 74, 107, 0.95) 50%, 
+            rgba(30, 58, 95, 0.9) 100%);
+        z-index: -1;
+    }
+    
+    .nav-content::after {
+        content: '';
+        position: absolute;
+        top: 20%;
+        right: -10%;
+        width: 300px;
+        height: 300px;
+        background: radial-gradient(circle, rgba(64, 224, 208, 0.1) 0%, transparent 70%);
+        border-radius: 50%;
+        animation: float 6s ease-in-out infinite;
+        z-index: -1;
+    }
+    
+    .nav-content.active {
+        transform: translateX(0) !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+        display: flex !important;
+        pointer-events: auto !important;
+        z-index: 9999 !important;
+        position: fixed !important;
+        left: 0 !important;
+        top: 0 !important;
+        width: 100vw !important;
+        height: 100vh !important;
+        background: rgba(30, 58, 95, 0.98) !important;
+    }
+    
+    /* Recreate nav-links inside mobile overlay */
+    .nav-content .nav-links {
+        display: flex !important; /* Show nav-links inside the overlay */
+        flex-direction: column;
+        gap: 0;
+        width: 100%;
+        text-align: center;
+        margin-top: 2rem;
+        list-style: none;
+        padding: 0;
+    }
+    
+    /* Recreate language switcher inside mobile overlay */
+    .nav-content .language-switcher {
+        display: flex !important; /* Show language switcher inside the overlay */
+        justify-self: center;
+        align-self: center;
+        margin-top: 2rem;
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 30px;
+        padding: 4px;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        backdrop-filter: blur(10px);
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    }
+    
+    .nav-links li {
+        width: 100%;
+        opacity: 0;
+        transform: translateY(30px);
+        animation: slideInNav 0.6s ease forwards;
+    }
+    
+    .nav-links li:nth-child(1) { animation-delay: 0.1s; }
+    .nav-links li:nth-child(2) { animation-delay: 0.2s; }
+    .nav-links li:nth-child(3) { animation-delay: 0.3s; }
+    .nav-links li:nth-child(4) { animation-delay: 0.4s; }
+    .nav-links li:nth-child(5) { animation-delay: 0.5s; }
+    
+    .nav-content .nav-links a {
+        font-size: 1.1rem;
+        padding: 1.2rem 2rem;
+        display: block;
+        border-radius: 12px;
+        margin-bottom: 0.8rem;
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        color: var(--white);
+        text-decoration: none;
+        position: relative;
+        overflow: hidden;
+        transition: all 0.3s cubic-bezier(0.4, 0.0, 0.2, 1);
+        font-weight: 500;
+        letter-spacing: 0.5px;
+    }
+    
+    .nav-content .nav-links a::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(90deg, transparent, rgba(64, 224, 208, 0.2), transparent);
+        transition: left 0.6s ease;
+    }
+    
+    .nav-content .nav-links a:hover::before {
+        left: 100%;
+    }
+    
+    .nav-content .nav-links a:hover {
+        background: rgba(64, 224, 208, 0.15);
+        border-color: rgba(64, 224, 208, 0.3);
+        transform: translateY(-3px);
+        box-shadow: 0 8px 25px rgba(64, 224, 208, 0.2);
+        color: var(--turquoise);
+    }
+    
+    .nav-content .nav-links a:active {
+        transform: translateY(-1px);
+    }
+    
+    .nav-content .language-switcher .lang-btn {
+        padding: 0.8rem 1.5rem;
+        font-size: 0.95rem;
+        min-width: 60px;
+        border-radius: 26px;
+        transition: all 0.3s cubic-bezier(0.4, 0.0, 0.2, 1);
+        font-weight: 600;
+        position: relative;
+        overflow: hidden;
+    }
+    
+    .nav-content .language-switcher .lang-btn::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: var(--gradient-primary);
+        transform: scale(0);
+        transition: transform 0.3s ease;
+        border-radius: 26px;
+        z-index: -1;
+    }
+    
+    .nav-content .language-switcher .lang-btn.active::before,
+    .nav-content .language-switcher .lang-btn:hover::before {
+        transform: scale(1);
+    }
+    
+    .lang-btn.active {
+        color: var(--navy-blue);
+        box-shadow: 0 4px 15px rgba(64, 224, 208, 0.3);
+    }
+    
+    .lang-btn:hover:not(.active) {
+        color: var(--white);
+        background: rgba(255, 255, 255, 0.1);
+    }
+    
+    /* Navigation Animation Keyframes */
+    @keyframes slideInNav {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    
+    @keyframes float {
+        0%, 100% {
+            transform: translateY(0px) rotate(0deg);
+        }
+        50% {
+            transform: translateY(-20px) rotate(180deg);
+        }
+    }
+    
+    /* Hamburger Menu - Professional Design */
+    .hamburger {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        cursor: pointer;
+        gap: 5px;
+        z-index: 1003;
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 8px;
+        padding: 10px;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        transition: all 0.3s cubic-bezier(0.4, 0.0, 0.2, 1);
+        position: relative;
+        overflow: hidden;
+    }
+    
+    .hamburger::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+        transition: left 0.6s ease;
+    }
+    
+    .hamburger:hover::before {
+        left: 100%;
+    }
+    
+    .hamburger:hover {
+        background: rgba(64, 224, 208, 0.15);
+        border-color: rgba(64, 224, 208, 0.3);
+        transform: scale(1.05);
+    }
+    
+    .hamburger span {
+        width: 28px;
+        height: 3px;
+        background: var(--white);
+        border-radius: 2px;
+        transition: all 0.3s cubic-bezier(0.4, 0.0, 0.2, 1);
+        transform-origin: center;
+        position: relative;
+    }
+    
+    .hamburger span::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: var(--turquoise);
+        border-radius: 2px;
+        transform: scaleX(0);
+        transition: transform 0.3s ease;
+    }
+    
+    .hamburger:hover span::before {
+        transform: scaleX(1);
+    }
+    
+    /* Hamburger Active State - Elegant X Animation */
+    .hamburger.active {
+        background: rgba(64, 224, 208, 0.2);
+        border-color: var(--turquoise);
+    }
+    
+    .hamburger.active span:nth-child(1) {
+        transform: rotate(45deg) translate(8px, 8px);
+        background: var(--turquoise);
+    }
+    
+    .hamburger.active span:nth-child(2) {
+        opacity: 0;
+        transform: scaleX(0);
+    }
+    
+    .hamburger.active span:nth-child(3) {
+        transform: rotate(-45deg) translate(8px, -8px);
+        background: var(--turquoise);
+    }
+    
+    /* Prevent body scroll when menu is open */
+    body.menu-open {
+        overflow: hidden;
+        height: 100vh;
+    }
+}
+
+/* ==== Small Mobile Devices ==== */
+@media (max-width: 479px) {
+    /* Base size adjustments */
+    html { 
+        font-size: 14px;
+        /* Improve touch target sizes */
+        --min-tap-target: 44px;
+        --min-tap-spacing: 8px;
+    }
+
+    /* Container refinements */
+    .container {
+        padding: 0 clamp(0.75rem, 4vw, 1rem);
+    }
+
+    /* Typography optimizations */
+    h1 { font-size: clamp(1.8rem, 7vw, 2.2rem); }
+    h2 { font-size: clamp(1.5rem, 6vw, 1.8rem); }
+    h3 { font-size: clamp(1.2rem, 5vw, 1.5rem); }
+    
+    /* Navigation improvements */
+    .nav-container {
+        padding: 0.5rem clamp(0.75rem, 4vw, 1rem);
+    }
+    
+    /* Enhanced touch targets */
+    .nav-links a,
+    .submit-btn,
+    .cta-button {
+        min-height: var(--min-tap-target);
+        padding: 0.5rem 1rem;
+        margin: var(--min-tap-spacing) 0;
+    }
+    
+    /* Form elements optimization */
+    input,
+    select,
+    textarea {
+        font-size: 16px !important; /* Prevent iOS zoom */
+        min-height: var(--min-tap-target);
+    }
+
+    /* Improved mobile spacing */
+    .hero-content,
+    .services-grid,
+    .about-cards {
+        gap: clamp(1rem, 5vw, 1.5rem);
+    }
+
+    /* WhatsApp button refinements */
+    .whatsapp-btn {
+        width: var(--min-tap-target);
+        height: var(--min-tap-target);
+        bottom: clamp(1rem, 5vw, 1.5rem);
+        right: clamp(1rem, 5vw, 1.5rem);
+    }
+}
+
+/* ==== Extra Small Mobile Devices ==== */
+@media (max-width: 359px) {
+    /* Navigation optimizations for 412x915 */
+    .nav-container {
+        padding: 0 0.9rem;
+    }
+    
+    .logo {
+        font-size: 1.6rem;
+    }
+    
+    /* Hamburger menu - larger touch target */
+    .hamburger {
+        gap: 5px;
+        padding: 12px;
+        border-radius: 10px;
+        margin-right: -12px; /* Compensate for padding */
+    }
+    
+    .hamburger span {
+        width: 30px;
+        height: 3.5px;
+    }
+    
+    .hamburger:hover {
+        transform: scale(1.08);
+    }
+    
+    /* Nav content optimization */
+    .nav-content {
+        padding: 1.8rem 0.9rem;
+    }
+    
+    .nav-links a {
+        font-size: 0.98rem;
+        padding: 0.75rem 0.9rem;
+        min-height: 46px;
+    }
+    
+    /* Hero section optimization for 412x915 viewport */
+    .hero-content {
+        gap: 2.5rem;
+        padding: 1.2rem 0.9rem;
+        min-height: auto;
+    }
+    
+    .hero-text h1 {
+        font-size: 2.2rem;
+        line-height: 1.15;
+        margin-bottom: 0.8rem;
+    }
+    
+    .hero-text p {
+        font-size: 1.05rem;
+        margin-bottom: 1.8rem;
+        line-height: 1.5;
+    }
+    
+    .cta-button {
+        padding: 0.95rem 2.2rem;
+        font-size: 0.92rem;
+        min-height: 46px;
+    }
+    
+    /* Hero image optimization - max 35% of viewport height */
+    .hero-image {
+        margin-bottom: 0.8rem;
+    }
+    
+    .slider-img {
+        max-height: 280px; /* ~31% of 915px viewport */
+        border-radius: 14px;
+    }
+    
+    .slider-btn {
+        width: 42px;
+        height: 42px;
+        font-size: 1.1rem;
+    }
+    
+    .slider-btn.prev {
+        left: 12px;
+    }
+    
+    .slider-btn.next {
+        right: 12px;
+    }
+    
+    /* Service cards optimization */
+    .service-card {
+        padding: 1.8rem 1.3rem;
+        min-height: 200px; /* Reduced from 240px */
+        margin-bottom: 1.2rem;
+    }
+    
+    .service-card h3 {
+        font-size: 1.25rem;
+        margin-bottom: 0.8rem;
+    }
+    
+    .service-card p {
+        font-size: 0.96rem;
+        line-height: 1.5;
+    }
+    
+    /* Forms optimization */
+    .contact-form, .feedback-form {
+        padding: 1.3rem;
+        margin: 0 0.5rem;
+    }
+    
+    .form-title {
+        font-size: 1.4rem;
+        margin-bottom: 1.3rem;
+    }
+    
+    .form-group {
+        margin-bottom: 1.3rem;
+    }
+    
+    .form-group label {
+        font-size: 0.92rem;
+        margin-bottom: 0.6rem;
+    }
+    
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        font-size: 0.96rem;
+        padding: 0.75rem;
+        min-height: 46px;
+    }
+    
+    .submit-btn {
+        padding: 0.95rem;
+        font-size: 0.96rem;
+        margin-top: 1.2rem;
+        min-height: 46px;
+    }
+    
+    /* Section titles optimization */
+    .section-title {
+        font-size: 1.9rem;
+        margin-bottom: 1.8rem;
+        padding: 0 0.9rem;
+        line-height: 1.25;
+    }
+    
+    /* About cards optimization */
+    .about-cards {
+        gap: 1.3rem;
+        padding: 0 0.9rem;
+    }
+    
+    .about-card {
+        padding: 1.6rem 1.2rem;
+        margin-bottom: 0.8rem;
+    }
+    
+    .about-card h3 {
+        font-size: 1.25rem;
+        margin-bottom: 0.8rem;
+    }
+    
+    .about-card p {
+        font-size: 0.94rem;
+        line-height: 1.55;
+    }
+    
+    /* Page spacing optimization */
+    .page-header {
+        padding: 1.8rem 0 1.2rem;
+    }
+    
+    .page-header h1 {
+        font-size: 2.1rem;
+        line-height: 1.2;
+    }
+    
+    .container {
+        padding: 0 0.9rem;
+    }
+    
+    /* Footer optimization */
+    .footer {
+        padding: 1.8rem 0.9rem 1.2rem;
+    }
+    
+    .footer-logo {
+        font-size: 1.4rem;
+        margin-bottom: 0.8rem;
+    }
+    
+    .footer-text {
+        font-size: 0.88rem;
+        margin-bottom: 1.2rem;
+        padding: 0 0.5rem;
+    }
+    
+    .footer-bottom p {
+        font-size: 0.78rem;
+        line-height: 1.4;
+    }
+    
+    /* WhatsApp button adjustment */
+    .whatsapp-btn {
+        bottom: 22px;
+        right: 22px;
+        width: 56px;
+        height: 56px;
+        font-size: 1.9rem;
+    }
+    
+    /* Message toast optimization */
+    .message-toast {
+        max-width: 92%;
+        padding: 1rem 1.5rem;
+        font-size: 0.9rem;
+        top: auto;
+        bottom: 90px;
+        transform: translateX(-50%) scale(0.95);
+        border-radius: 10px;
+    }
+    
+    .message-toast.show {
+        transform: translateX(-50%) scale(1);
+    }
+}
+
+/* Small mobile - iPhone SE, older Android */
+@media (max-width: 480px) {
+    /* Additional optimizations for very small screens */
+    .nav-container {
+        padding: 0 0.7rem;
+    }
+    
+    .logo {
+        font-size: 1.45rem;
+    }
+    
+    /* Hamburger optimized for very small screens */
+    .hamburger {
+        padding: 10px;
+        border-radius: 8px;
+    }
+    
+    .hamburger span {
+        width: 26px;
+        height: 3px;
+    }
+    
+    /* Navigation content optimized */
+    .nav-content {
+        padding: 100px 0.7rem 1.5rem;
+    }
+    
+    .nav-links a {
+        font-size: 1rem;
+        padding: 1rem 1.5rem;
+        margin-bottom: 0.6rem;
+    }
+    
+    .language-switcher {
+        margin-top: 1.5rem;
+    }
+    
+    .lang-btn {
+        padding: 0.7rem 1.2rem;
+        font-size: 0.9rem;
+        min-width: 55px;
+    }
+    
+    .hero-text h1 {
+        font-size: 1.95rem;
+        line-height: 1.1;
+    }
+    
+    .hero-text p {
+        font-size: 0.98rem;
+        margin-bottom: 1.6rem;
+    }
+    
+    .cta-button {
+        padding: 0.9rem 2rem;
+        font-size: 0.88rem;
+    }
+    
+    .slider-img {
+        max-height: 240px;
+        border-radius: 12px;
+    }
+    
+    .slider-btn {
+        width: 38px;
+        height: 38px;
+        font-size: 0.95rem;
+    }
+    
+    .service-card {
+        padding: 1.5rem 1.1rem;
+        min-height: 180px;
+    }
+    
+    .service-card h3 {
+        font-size: 1.15rem;
+    }
+    
+    .service-card p {
+        font-size: 0.92rem;
+    }
+    
+    .contact-form, .feedback-form {
+        padding: 1.1rem;
+        margin: 0 0.3rem;
+    }
+    
+    .form-title {
+        font-size: 1.25rem;
+        margin-bottom: 1.1rem;
+    }
+    
+    .form-group {
+        margin-bottom: 1.1rem;
+    }
+    
+    .form-group label {
+        font-size: 0.88rem;
+    }
+    
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        font-size: 0.92rem;
+        padding: 0.68rem;
+        min-height: 44px;
+    }
+    
+    .submit-btn {
+        padding: 0.85rem;
+        font-size: 0.92rem;
+        min-height: 44px;
+    }
+    
+    .section-title {
+        font-size: 1.7rem;
+        margin-bottom: 1.5rem;
+        padding: 0 0.7rem;
+    }
+    
+    .about-card {
+        padding: 1.4rem 1rem;
+    }
+    
+    .about-card h3 {
+        font-size: 1.15rem;
+    }
+    
+    .about-card p {
+        font-size: 0.9rem;
+    }
+    
+    .page-header h1 {
+        font-size: 1.9rem;
+    }
+    
+    .container {
+        padding: 0 0.7rem;
+    }
+    .nav-container {
+        padding: 0 0.8rem;
+    }
+    
+    .logo {
+        font-size: 1.5rem;
+    }
+    
+    .nav-content {
+        padding: 1.5rem 0.8rem;
+    }
+    
+    .nav-links a {
+        font-size: 0.95rem;
+        padding: 0.7rem 0.8rem;
+    }
+    
+    .hamburger {
+        gap: 3px;
+    }
+    
+    .hamburger span {
+        width: 22px;
+        height: 2.5px;
+    }
+    
+    .hero-content {
+        gap: 2rem;
+        padding: 1rem;
+    }
+    
+    .hero-text h1 {
+        font-size: 2rem;
+        line-height: 1.2;
+    }
+    
+    .hero-text p {
+        font-size: 1rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .cta-button {
+        padding: 1rem 2rem;
+        font-size: 0.9rem;
+    }
+    
+    /* Small mobile hero image optimization */
+    .hero-image {
+        margin-bottom: 0.5rem;
+    }
+    
+    .slider-img {
+        max-height: 250px;
+        border-radius: 12px;
+    }
+    
+    .slider-btn {
+        width: 40px;
+        height: 40px;
+        font-size: 1rem;
+    }
+    
+    .slider-btn.prev {
+        left: 10px;
+    }
+    
+    .slider-btn.next {
+        right: 10px;
+    }
+    
+    /* Small mobile forms optimization */
+    .contact-form, .feedback-form {
+        padding: 1rem;
+    }
+    
+    .form-title {
+        font-size: 1.3rem;
+        margin-bottom: 1.2rem;
+    }
+    
+    .form-group {
+        margin-bottom: 1.2rem;
+    }
+    
+    .form-group label {
+        font-size: 0.9rem;
+    }
+    
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        font-size: 0.95rem;
+        padding: 0.7rem;
+    }
+    
+    .submit-btn {
+        padding: 0.9rem;
+        font-size: 0.95rem;
+    }
+    
+    /* Checkbox styles moved to styles.css for consistency */
+    
+    .contact-info {
+        padding: 1rem;
+    }
+    
+    .contact-info h3 {
+        font-size: 1.2rem;
+    }
+    
+    .contact-info p {
+        font-size: 0.9rem;
+    }
+    
+    /* Footer Mobile */
+    .footer {
+        padding: 2rem 1rem 1rem;
+        text-align: center;
+    }
+    
+    .footer-content {
+        max-width: 100%;
+        padding: 0;
+    }
+    
+    .footer-logo {
+        font-size: 1.5rem;
+        margin-bottom: 1rem;
+    }
+    
+    .footer-text {
+        font-size: 0.9rem;
+        margin-bottom: 1.5rem;
+        padding: 0 1rem;
+    }
+    
+    .footer-bottom p {
+        font-size: 0.8rem;
+        line-height: 1.4;
+    }
+    
+    /* WhatsApp Button Mobile */
+    .whatsapp-btn {
+        bottom: 20px;
+        right: 20px;
+        width: 55px;
+        height: 55px;
+        font-size: 1.8rem;
+        border-radius: 50%;
+        background: #25D366;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-decoration: none;
+        box-shadow: 0 4px 12px rgba(37, 211, 102, 0.4);
+        transition: all 0.3s ease;
+        z-index: 1000;
+        position: fixed;
+    }
+    
+    .whatsapp-btn:hover {
+        transform: scale(1.1);
+        box-shadow: 0 6px 20px rgba(37, 211, 102, 0.6);
+    }
+    
+    /* Page Headers Mobile */
+    .page-header {
+        padding: 2rem 0 1.5rem;
+        margin-top: 80px;
+    }
+    
+    .page-header h1 {
+        font-size: 2rem;
+        text-align: center;
+        margin-bottom: 0.5rem;
+    }
+    
+    /* Section Titles Mobile */
+    .section-title {
+        font-size: 2rem;
+        text-align: center;
+        margin-bottom: 2rem;
+        padding: 0 1rem;
+    }
+    
+    /* Loading Indicator Mobile */
+    .loading-indicator {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(30, 58, 95, 0.9);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 9999;
+    }
+    
+    .spinner {
+        width: 40px;
+        height: 40px;
+        border: 4px solid rgba(255, 255, 255, 0.3);
+        border-top: 4px solid var(--turquoise);
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+    }
+    
+    /* Message Toast Mobile */
+    .message-toast {
+        position: fixed;
+        bottom: 80px;
+        top: auto;
+        left: 50%;
+        transform: translateX(-50%) scale(0.95);
+        max-width: 88%;
+        min-width: 250px;
+        padding: 0.9rem 1.3rem;
+        border-radius: 8px;
+        font-size: 0.85rem;
+        z-index: 10000;
+        line-height: 1.3;
+    }
+    
+    .message-toast.show {
+        transform: translateX(-50%) scale(1);
+    }
+}
+
+/* Desktop - Hide hamburger menu */
+@media (min-width: 769px) {
+    .hamburger {
+        display: none !important;
+    }
+    
+    .nav-content {
+        position: static !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+        transform: none !important;
+        background: none !important;
+        backdrop-filter: none !important;
+        padding: 0 !important;
+        flex-direction: row !important;
+        gap: 2rem !important;
+    }
+    
+    .nav-links {
+        flex-direction: row !important;
+        gap: 2rem !important;
+    }
+}
+
+/* Utility classes for mobile navigation */
+.hamburger {
+    display: none; /* Hidden by default, shown in mobile media queries */
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 10px;
+    border-radius: 8px;
+    transition: all 0.3s cubic-bezier(0.4, 0.0, 0.2, 1);
+    position: relative;
+    z-index: 1003;
+    gap: 5px;
+    width: 48px;
+    height: 48px;
+    overflow: hidden;
+}
+
+.hamburger::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.6s ease;
+}
+
+.hamburger:hover::before {
+    left: 100%;
+}
+
+.hamburger:hover {
+    background: rgba(64, 224, 208, 0.15);
+    border-color: rgba(64, 224, 208, 0.3);
+    transform: scale(1.05);
+}
+
+.hamburger span {
+    width: 28px;
+    height: 3px;
+    background: var(--white);
+    border-radius: 2px;
+    transition: all 0.3s cubic-bezier(0.4, 0.0, 0.2, 1);
+    transform-origin: center;
+    position: relative;
+}
+
+.hamburger span::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: var(--turquoise);
+    border-radius: 2px;
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+}
+
+.hamburger:hover span::before {
+    transform: scaleX(1);
+}
+
+/* Hamburger Active State - Elegant X Animation */
+.hamburger.active {
+    background: rgba(64, 224, 208, 0.2);
+    border-color: var(--turquoise);
+}
+
+.hamburger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(8px, 8px);
+    background: var(--turquoise);
+}
+
+.hamburger.active span:nth-child(2) {
+    opacity: 0;
+    transform: scaleX(0);
+}
+
+.hamburger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(8px, -8px);
+    background: var(--turquoise);
+}
+
+/* Keyboard navigation improvements for mobile */
+@media (max-width: 768px) {
+    .nav-links a:focus,
+    .lang-btn:focus,
+    .hamburger:focus {
+        outline: 3px solid var(--turquoise);
+        outline-offset: 3px;
+        box-shadow: 0 0 0 6px rgba(64, 224, 208, 0.2);
+    }
+    
+    /* Improve touch targets */
+    .nav-links a,
+    .lang-btn,
+    .submit-btn,
+    .cta-button {
+        min-height: 44px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .hamburger:focus {
+        background: rgba(64, 224, 208, 0.2);
+        border-color: var(--turquoise);
+    }
+    
+    /* Prevent body scroll when menu is open */
+    body.menu-open {
+        overflow: hidden;
+        position: fixed;
+        width: 100%;
+    }
+    
+    /* Loading state for menu */
+    .nav-content.loading .nav-links li {
+        animation: none;
+        opacity: 0.3;
+    }
+    
+    /* Enhanced mobile menu backdrop */
+    .nav-content.active::before {
+        animation: fadeInBackdrop 0.4s ease forwards;
+    }
+    
+    @keyframes fadeInBackdrop {
+        from {
+            opacity: 0;
+        }
+        to {
+            opacity: 1;
+        }
+    }
+}
+
+/* Services Grid Responsive */
+@media (max-width: 1024px) {
+    .services-grid {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 1.5rem;
+    }
+    
+    .service-card {
+        padding: 2rem;
+        min-height: 260px;
+    }
+}
+
+@media (max-width: 768px) {
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        padding: 0 1rem;
+    }
+    
+    .service-card {
+        padding: 2rem 1.5rem;
+        min-height: 240px;
+    }
+    
+    .service-icon {
+        width: 70px;
+        height: 70px;
+    }
+    
+    .service-icon img {
+        width: 35px;
+        height: 35px;
+    }
+    
+    .service-card h3 {
+        font-size: 1.3rem;
+    }
+    
+    .contact-layout {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    /* Forms Mobile Optimization */
+    .contact-form, .feedback-form {
+        padding: 1.5rem;
+        margin: 0;
+    }
+    
+    .form-title {
+        font-size: 1.5rem;
+        margin-bottom: 1.5rem;
+        text-align: center;
+    }
+    
+    .form-group {
+        margin-bottom: 1.5rem;
+    }
+    
+    .form-group label {
+        font-size: 0.95rem;
+        margin-bottom: 0.5rem;
+        display: block;
+        font-weight: 600;
+    }
+    
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        font-size: 1rem;
+        padding: 0.8rem;
+        border-radius: 8px;
+        border: 2px solid #e1e5e9;
+        width: 100%;
+        transition: all 0.3s ease;
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        appearance: none;
+    }
+    
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+        border-color: var(--turquoise);
+        outline: none;
+        box-shadow: 0 0 0 3px rgba(64, 224, 208, 0.1);
+    }
+    
+    .form-group select {
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m6 8 4 4 4-4'/%3e%3c/svg%3e");
+        background-position: right 0.5rem center;
+        background-repeat: no-repeat;
+        background-size: 1.5em 1.5em;
+        padding-right: 2.5rem;
+    }
+    
+    .submit-btn {
+        width: 100%;
+        padding: 1rem;
+        font-size: 1rem;
+        font-weight: 600;
+        border: none;
+        border-radius: 8px;
+        background: var(--gradient-primary);
+        color: var(--white);
+        cursor: pointer;
+        transition: all 0.3s ease;
+        margin-top: 1rem;
+    }
+    
+    .submit-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 25px rgba(64, 224, 208, 0.3);
+    }
+    
+    .submit-btn:active {
+        transform: translateY(0);
+    }
+    
+    /* Checkbox styles consolidated in styles.css */
+    
+    /* Contact Info Mobile */
+    .contact-info {
+        padding: 1.5rem;
+        text-align: center;
+    }
+    
+    .contact-info h3 {
+        font-size: 1.3rem;
+        margin-bottom: 1rem;
+    }
+    
+    .contact-info p {
+        font-size: 0.95rem;
+        margin-bottom: 0.8rem;
+    }
+    
+    /* About Us Mobile */
+    .about-cards {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        padding: 0 1rem;
+    }
+    
+    .about-card {
+        padding: 2rem 1.5rem;
+        text-align: center;
+    }
+    
+    .about-card h3 {
+        font-size: 1.4rem;
+        margin-bottom: 1rem;
+    }
+    
+    .about-card p {
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+    
+    /* WhatsApp Button Tablet/Mobile */
+    .whatsapp-btn {
+        bottom: 25px;
+        right: 25px;
+        width: 60px;
+        height: 60px;
+        font-size: 2rem;
+    }
+    
+    /* Page spacing mobile */
+    .page {
+        min-height: calc(100vh - 80px);
+        padding-top: 80px;
+    }
+    
+    .page-header {
+        padding: 1.5rem 0 1rem;
+        margin-top: 0;
+    }
+    
+    .page-header h1 {
+        font-size: 2.2rem;
+    }
+    
+    /* Container mobile */
+    .container {
+        padding: 0 1rem;
+    }
+    
+    /* Services section mobile */
+    .services {
+        padding: 3rem 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .service-card {
+        padding: 1.5rem;
+        min-height: 220px;
+    }
+    
+    .service-card h3 {
+        font-size: 1.2rem;
+    }
+    
+    .service-card p {
+        font-size: 0.92rem;
+    }
+    
+    /* About Us Cards - very small screens */
+    .about-card {
+        padding: 1.4rem 1rem;
+    }
+    
+    .about-card h3 {
+        font-size: 1.15rem;
+        margin-bottom: 0.8rem;
+    }
+    
+    .about-card p {
+        font-size: 0.9rem;
+        line-height: 1.6;
+    }
+    
+    /* Footer and global elements for very small screens */
+    .footer {
+        padding: 1.5rem 0.7rem 1rem;
+    }
+    
+    .footer-logo {
+        font-size: 1.3rem;
+    }
+    
+    .footer-text {
+        font-size: 0.85rem;
+        padding: 0 0.3rem;
+    }
+    
+    .footer-bottom p {
+        font-size: 0.75rem;
+    }
+    
+    .whatsapp-btn {
+        bottom: 18px;
+        right: 18px;
+        width: 52px;
+        height: 52px;
+        font-size: 1.7rem;
+    }
+}
+
+/* New suggested styles for mobile */
+@media (max-width: 767px) {
+    .hero {
+        min-height: unset !important;
+        height: auto !important;
+        padding: 1.2rem 0 0 0 !important;
+        margin-bottom: 0 !important;
+        position: relative;
+    }
+    .hero-content {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: flex-start !important;
+        gap: 1rem !important;
+        padding: 0 0.5rem !important;
+        width: 100% !important;
+        min-height: unset !important;
+        box-sizing: border-box;
+        text-align: center;
+    }
+    .hero-image.slider {
+        position: relative !important;
+        width: 100% !important;
+        min-height: 160px !important;
+        max-width: 100% !important;
+        max-height: 220px !important;
+        height: auto !important;
+        margin: 0 auto !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        border-radius: 0 !important;
+        overflow: hidden !important;
+        left: unset !important;
+        margin-left: unset !important;
+        aspect-ratio: unset !important;
+    }
+
+    .slider-btn {
+        display: none !important;
+    }
+    .hamburger {
+        display: flex !important;
+        position: fixed !important;
+        top: 1rem !important;
+        right: 1rem !important;
+        z-index: 1003 !important;
+    }
+    .hero-text {
+        width: 100% !important;
+        margin: 0 auto !important;
+        padding: 0 !important;
+    }
+    .hero-text h1 {
+        font-size: 1.25rem !important;
+        margin-bottom: 0.6rem !important;
+        text-align: center !important;
+    }
+    .hero-text p {
+        font-size: 1rem !important;
+        margin-bottom: 1.1rem !important;
+        text-align: center !important;
+    }
+}
